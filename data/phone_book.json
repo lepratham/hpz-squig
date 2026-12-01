@@ -67,6 +67,7 @@
             {"name": "Andromeda Emerald", "file": "Campfire Andromeda Emerald"},
             {"name": "Astrolith", "file": "Campfire Astrolith"},
             {"name": "Axion", "file": "Campfire Axion"},
+            {"name": "Grand Luna", "file": "Campfire Grand Luna"},
             {"name": "Iris", "file": "Campfire Iris"},
             {"name": "Ponderosa", "file": "Campfire Ponderosa"},
             {"name": "Trifecta", "file": "Campfire Trifecta"}
@@ -84,20 +85,32 @@
         "name": "ddHifi",
         "phones": [
             {"name": "x Headphone Zone Iris", "file": "Iris"},
-            {"name": "x Headphone Zone Skyfall", "file": "Skyfall"}
+            {"name": "x Headphone Zone Skyfall", "file": "Skyfall"},
+            {"name": "x Moondrop Surface", "file": "ddhifi Moondrop Surface"}
         ]
     },
     {
         "name": "Dita",
         "phones": [
+            {"name": "Prelude", "file": "Dita Prelude"},
             {"name": "Project M2", "file": "Project M2"}
         ]
     },
     {
         "name":   "Dunu",
         "phones": [
+            {"name": "DN-142", "file": "Dunu DN 142"},
+            {"name": "x GizAudio DaVinci", "file": "Dunu Davinci"},
+            {"name": "x Koto Ito", "file": "Dunu Koto Ito"},
             {"name": "Titan X", "file": "Dunu Titan X", "shopLink": "https://www.headphonezone.in/products/dunu-titan-x"}
+
         ] 
+    },
+    {
+        "name": "Empire Ears",
+        "phones": [
+            {"name": "Odin MK II", "file": "Empire Ears Odin MK II"}
+        ]
     },
     {
         "name":   "Etymotic",
@@ -113,6 +126,29 @@
         ]
     },
     {
+        "name": "FiiO",
+        "phones": [
+            {"name": "FP3", "file": "FiiO FP3"},
+            {"name": "FX17", "file": "FiiO FX17"},
+            {"name": "JD1", "file": "FiiO JD1"},
+            {"name": "JD10", "file": "FiiO JD10"},
+            {"name": "JH13", "file": "FiiO JH13"}
+        ]
+    },
+    {
+        "name": "Harmonic Empire",
+        "phones": [
+            {"name": "Cai Wenji", "file": "Harmonic Empire Cai Wenji"},
+            {"name": "Xiao Qiao", "file": "Harmonic Empire Xiao Qiao"}
+        ]
+    },
+    {
+        "name": "Hidizs",
+        "phones": [
+            {"name": "MP145 Pro", "file": "Hidizs MP145 Pro"}
+        ]
+    },
+    {
         "name": "JCally",
         "phones": [
             {"name": "Space", "file": ["Space Type C", "Space 3.5mm"],"suffixes": ["Type C", "3.5mm"]}
@@ -122,13 +158,53 @@
         "name": "Juzear",
         "phones": [
             {"name": "x Headphone Zone Defiant", "file": "Defiant"},
-            {"name": "Light Shuttle", "file": "Juzear Light Shuttle"}
+            {"name": "Harrier", "file": "Juzear Harrier"},
+            {"name": "Light Shuttle", "file": "Juzear Light Shuttle"},
+            {"name": "Nimbus", "file": "Juzear Nimbus"},
+            {"name": "x Koto Nebula", "file": "Juzear x Koto Nebula"}
         ]
     },
-        {
+    {
+        "name": "Kefine",
+        "phones": [
+            {"name": "Klean", "file": "Kefine Klean"},
+            {"name": "Klean SV", "file": "Kefine Klean SV"},
+            {"name": "Loric", "file": "Kefine Loric"}
+        ]
+    },
+    {
+        "name": "Kiwi Ears",
+        "phones": [
+            {"name": "Belle", "file": "Kiwi Belle"},
+            {"name": "Cadenza", "file": "Kiwi Ears Cadenza"},
+            {"name": "Cadenza II", "file": "Kiwi Cadenza II"},
+            {"name": "Quartet", "file": ["Kiwi Quartet 1D 2U","Kiwi Quartet 1U 2D","Kiwi Quartet 3D","Kiwi Quartet 3U"], "suffixes": ["1D 2U", "1U 2D", "3D", "3U"]},
+            {"name": "Quintet", "file": "Kiwi Quintet"}
+        ]
+    },   
+    {
         "name": "Kotori Audio",
         "phones": [
             {"name": "Zephyr", "file": "Kotori Audio Zephyr"}
+        ]
+    },
+    {
+        "name": "KZ",
+        "phones": [
+            {"name": "Axas", "file": "KZ Axas"},
+            {"name": "Castor", "file": "KZ Castor"},
+            {"name": "Castor Pro (Bass Edition)", "file": "KZ Castor Pro (Bass Edition)"},
+            {"name": "Castor Pro (Harman Edition)", "file": "KZ Castor Pro (Harman Target)"},
+            {"name": "Decet", "file": "KZ Decet"},
+            {"name": "Duonic", "file": "KZ Duonic"},
+            {"name": "EDX Pro", "file": "KZ EDX Pro"},
+            {"name": "Gale", "file": "KZ Gale"},
+            {"name": "Phantom", "file": "KZ Phantom"},
+            {"name": "Pisces", "file": "KZ Pisces"},
+            {"name": "Thunder", "file": "KZ Thunder"},
+            {"name": "ZA12", "file": "KZ ZA12"},
+            {"name": "ZSN Pro 2", "file": "KZ ZSN Pro 2"},
+            {"name": "ZSN Pro X", "file": "KZ ZSN Pro X"}
         ]
     },
     {
@@ -136,6 +212,7 @@
         "phones": [
             {"name": "Astralis", "file": "Letshuoer Astralis"},
             {"name": "Cadenza 4", "file": "Letshuoer Cadenza 4"},
+            {"name": "Cadenza 12", "file": "Letshuoer Cadenza 12"},
             {"name": "S12 Pro", "file": "Letshuoer S12 Pro"},
             {"name": "S12 Ultra", "file": "Letshuoer S12 Ultra"}
         ]
@@ -149,13 +226,24 @@
     {
         "name": "Moondrop",
         "phones": [
-            {"name": "Blessing 3", "file": ["Blessing 3", "Blessing 3 (10 Ohm)"],"suffixes": ["", "(10 Ohm)"]}
+            {"name": "Aria 2", "file": "Moondrop Aria 2"},
+            {"name": "Blessing 3", "file": ["Blessing 3", "Blessing 3 (10 Ohm)"],"suffixes": ["", "(10 Ohm)"]},
+            {"name": "Chu 3", "file": "Moondrop Chu 3"},
+            {"name": "Dark Saber", "file": "Moondrop Dark Saber"},
+            {"name": "Lan II (Pop)", "file": "Moondrop Lan II POP"},
+            {"name": "Lan II (Ref)", "file": "Moondrop Lan II REF"},
+            {"name": "Meteor", "file": "Moondrop Meteor"},
+            {"name": "Quarks 2", "file": "Moondrop QUARK 2"}
         ]
     },
     {
         "name": "Noble Audio",
         "phones": [
+            {"name": "Agis II", "file": "Noble Audio Agis II"},
             {"name": "Iris", "file": "Noble Audio Iris"},
+            {"name": "Knight", "file": "Noble Audio Knight"},
+            {"name": "Kronos", "file": "Noble Audio Kronos"},
+            {"name": "Lu Ban", "file": "Noble Audio Lu Ban"},
             {"name": "Shogun", "file": "Noble Audio Shogun"},
             {"name": "Vanguard", "file": "Noble Audio Vanguard"},
             {"name": "Van Gogh", "file": "Noble Audio Van Gogh"}
@@ -169,12 +257,40 @@
         ]
     },
     {
+        "name": "Oriveti",
+        "phones": [
+            {"name": "Blackbird", "file": "Oriveti Blackbird"},
+            {"name": "Grand Supremacy", "file": "Oriveti Grand Supremacy"},
+            {"name": "OD200", "file": "Oriveti OD200"}
+        ]
+    },
+    {
         "name": "Sennheiser",
         "phones": [
             {"name": "IE200", "file": "Sennheiser IE 200"},
             {"name": "IE300", "file": "Sennheiser IE 300"},
             {"name": "IE600", "file": "Sennheiser IE 600"},
             {"name": "IE900", "file": "Sennheiser IE 900"}
+        ]
+    },
+    {
+        "name": "Simgot",
+        "phones": [
+            {"name": "EA500LM", "file": "Simgot EA500LM"},
+            {"name": "EG280", "file": "Simgot EG280"},
+            {"name": "EW100P", "file": "Simgot EW100P"},
+            {"name": "EW200", "file": "Simgot EW200"},
+            {"name": "EW200 DSP", "file": "Simgot EW200 DSP"},
+            {"name": "EW300 HBB Edition", "file": "Simgot EW300 HBB Edition"},
+            {"name": "SuperMix 4", "file": "Simgot SuperMix 4"},
+            {"name": "SuperMix 5", "file": "Simgot SuperMix 5"}
+        ]
+    },
+        {
+        "name": "Sony",
+        "phones": [
+            {"name": "IER-M500", "file": "Sony IER M500"},
+            {"name": "IER-Z1R", "file": "Sony IER Z1R"}
         ]
     },
     {
@@ -188,7 +304,8 @@
                 "price": "₹ 15,999",
                 "shopLink": "https://www.headphonezone.in/products/truthear-nova"
             },
-            {"name": "Hexa", "file": "Hexa"}
+            {"name": "Hexa", "file": "Hexa"},
+            {"name": "Zero:Red", "file": "Truthear Zero Red"}
         ]
     },
     {
