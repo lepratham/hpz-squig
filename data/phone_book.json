@@ -4,9 +4,9 @@
         "name": "64 Audio",
         "phones": [
             {"name":"Solo", "file":"64 Audio Solo"},
-            {"name":"U12t", "file":"64 Audio U12t"},
-            {"name":"U18t", "file":"64 Audio U18t"},
-            {"name":"U4s", "file":"64 Audio U4s"},
+            {"name":"U12t", "file": ["64 Audio U12t (m12)", "64 Audio U12t (m15)", "64 Audio U12t (m20)", "64 Audio U12t (mX)"], "suffixes": ["m12","m15","m20","mX"]},
+            {"name":"U18t", "file": ["64 Audio U18t (m12)", "64 Audio U18t (m15)", "64 Audio U18t (m20)", "64 Audio U18t (mX)"], "suffixes": ["m12","m15","m20","mX"]},
+            {"name":"U4s", "file": ["64 Audio U4s (m12)", "64 Audio U4s (m15)", "64 Audio U4s (m20)", "64 Audio U4s (mX)"], "suffixes": ["m12","m15","m20","mX"]},
             {"name":"x Astell & Kern XIO", "file":"64 Audio x Astell _ Kern XIO"},
             {"name":"Volur", "file":"64 Audio Volur"}
         ]
@@ -85,6 +85,7 @@
         "name": "ddHifi",
         "phones": [
             {"name": "x Headphone Zone Iris", "file": "Iris"},
+            {"name": "x Moondrop Memory", "file": "ddHifi x Moondrop Memory"},
             {"name": "x Headphone Zone Skyfall", "file": "Skyfall"},
             {"name": "x Moondrop Surface", "file": "ddhifi Moondrop Surface"}
         ]
@@ -92,6 +93,7 @@
     {
         "name": "Dita",
         "phones": [
+            {"name": "MECHA", "file": "Dita Audio MECHA"},
             {"name": "Prelude", "file": "Dita Prelude"},
             {"name": "Project M2", "file": "Project M2"}
         ]
@@ -113,6 +115,13 @@
         ]
     },
     {
+        "name": "EPZ",
+        "phones": [
+            {"name": "P40", "file": "EPZ P40"},
+            {"name": "P50", "file": "EPZ P50"}
+        ]
+    },
+    {
         "name":   "Etymotic",
         "phones": [
             {
@@ -123,6 +132,13 @@
                 "price": "",
                 "shopLink": ""
             }
+        ]
+    },
+    {
+        "name": "FATfrequency",
+        "phones": [
+            {"name": "x HBB Deuce", "file": "FATfreq X HBB Deuce"},
+            {"name": "Grand Maestro", "file": ["Grand Maestro (Blue Module)", "Grand Maestro (Black Module)"], "suffixes": ["Blue Module","Black Module"]}
         ]
     },
     {
@@ -185,6 +201,7 @@
     {
         "name": "Kotori Audio",
         "phones": [
+            {"name": "Vampire", "file": "Kotori Audio Vampire"},
             {"name": "Zephyr", "file": "Kotori Audio Zephyr"}
         ]
     },
@@ -213,6 +230,7 @@
             {"name": "Astralis", "file": "Letshuoer Astralis"},
             {"name": "Cadenza 4", "file": "Letshuoer Cadenza 4"},
             {"name": "Cadenza 12", "file": "Letshuoer Cadenza 12"},
+            {"name": "DX1", "file": "Letshuoer DX1"},
             {"name": "S12 Pro", "file": "Letshuoer S12 Pro"},
             {"name": "S12 Ultra", "file": "Letshuoer S12 Ultra"}
         ]
@@ -265,6 +283,13 @@
         ]
     },
     {
+        "name": "Pula",
+        "phones": [
+            {"name": "Anvil 114", "file": "Pula Anvil 114"},
+            {"name": "x Headphone Zone Unicrom", "file": "HPZ X Pula - Unicrom"}
+        ]
+    },
+    {
         "name": "Sennheiser",
         "phones": [
             {"name": "IE200", "file": "Sennheiser IE 200"},
@@ -286,7 +311,14 @@
             {"name": "SuperMix 5", "file": "Simgot SuperMix 5"}
         ]
     },
-        {
+    {
+        "name": "Softears",
+        "phones": [
+            {"name": "RS10", "file": "Softears RS10"},
+            {"name": "Volume", "file": "Softears Volume S"}
+        ]
+    },
+    {
         "name": "Sony",
         "phones": [
             {"name": "IER-M500", "file": "Sony IER M500"},
@@ -305,17 +337,21 @@
                 "shopLink": "https://www.headphonezone.in/products/truthear-nova"
             },
             {"name": "Hexa", "file": "Hexa"},
+            {"name": "Pure", "file": "Pure"},
+            {"name": "Zero:Blue 2", "file": ["Zero Blue 2","Zero Blue 2 (With Impedance Adapter)"], "suffixes": ["", "with Impedance Adapter"]},
             {"name": "Zero:Red", "file": "Truthear Zero Red"}
         ]
     },
     {
         "name": "Tangzu",
         "phones": [
+            {"name": "Nezha", "file": "Tangzu Nezha"},
             {"name": "Tian Peng", "file": "Tangzu Tian Peng"},
             {"name": "Wan'er S.G", "file": "Tangzu Waner S.G"},
             {"name": "Wan'er S.G 2", "file": "Tangzu Waner S.G 2"},
             {"name": "Wan'er S.G 2 Red Lion", "file": "Red Lion"},
             {"name": "Wukong Monkey King", "file": "Tangzu Wukong Monkey"},
+            {"name": "XT-01", "file": "Tangzu XT01"},
             {"name": "XuanWu Gate", "file": "Tangzu XuanWu Gate"},
             {"name": "Zetian Wu Legend", "file": "Tangzu Zetian Wu Legend"}
         ]
